@@ -4,7 +4,7 @@ A project for my web development class that has descriptions and app icons for m
 
 ## Project files
 
-- `GameIndex.html` - The homepage that has the descriptions of the games as well as their app icons. It holds a link to the quiz page.
+- `index.html` - The homepage that has the descriptions of the games as well as their app icons. It holds a link to the quiz page.
 - `GameQuiz.html` - The quiz page that uses javascript to change with user input.
 - `GameStyle.css` - The stylesheet that is sued across the project.
 - `GameJavaScript.js` - The javascript file that handles the scoring, answer feedback, and the submit/reset behavior.
