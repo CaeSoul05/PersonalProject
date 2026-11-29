@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Game Quiz</title>
+        <!--The stylesheet for the page -->
+        <link rel="stylesheet" href="GameStyle.css">
+    </head>
+    <body>
+        <main>
+            <h1>Quiz Time!</h1>
+            <!-- This holds the quiz questions that the JavaScript will interact with -->
+            <form id="quiz">
+                <fieldset data-answer="c">
+                    <legend>Which game is a first-person looter shooter?</legend>
+                    <label data-choice="a"><input type="radio" name="q1" value="a"> Helldivers 2</label>
+                    <label data-choice="b"><input type="radio" name="q1" value="b"> Wuthering Waves</label>
+                    <label data-choice="c"><input type="radio" name="q1" value="c"> Borderlands 3</label>
+                </fieldset>
+
+                <fieldset data-answer="a">
+                    <legend>In Helldivers 2, you are slaying the enemies of ___ Democracy!</legend>
+                    <label data-choice="a"><input type="radio" name="q2" value="a"> Managed</label>
+                    <label data-choice="b"><input type="radio" name="q2" value="b"> Republic</label>
+                    <label data-choice="c"><input type="radio" name="q2" value="c"> Free</label>
+                </fieldset>
+
+                <fieldset data-answer="b">
+                    <legend>Valheim is based on which mythology?</legend>
+                    <label data-choice="a"><input type="radio" name="q3" value="a"> Chinese</label>
+                    <label data-choice="b"><input type="radio" name="q3" value="b"> Norse</label>
+                    <label data-choice="c"><input type="radio" name="q3" value="c"> Aztec</label>
+                </fieldset>
+
+                <fieldset data-answer="b">
+                    <legend>Which of these is a gacha game?</legend>
+                    <label data-choice="a"><input type="radio" name="q4" value="a"> Baldur's Gate 3</label>
+                    <label data-choice="b"><input type="radio" name="q4" value="b"> Wuthering Waves</label>
+                    <label data-choice="c"><input type="radio" name="q4" value="c"> Terraria</label>
+                </fieldset>
+
+                <fieldset data-answer="c">
+                    <legend>Baldur's Gate 3 is set in which universe?</legend>
+                    <label data-choice="a"><input type="radio" name="q5" value="a"> Marvel</label>
+                    <label data-choice="b"><input type="radio" name="q5" value="b"> Lord of the Rings</label>
+                    <label data-choice="c"><input type="radio" name="q5" value="c"> Dungeons & Dragons</label>
+                </fieldset>
+
+                <fieldset data-answer="a">
+                    <legend>Terraria is a ___ adventure game.</legend>
+                    <label data-choice="a"><input type="radio" name="q6" value="a"> Sandbox</label>
+                    <label data-choice="b"><input type="radio" name="q6" value="b"> Action</label>
+                    <label data-choice="c"><input type="radio" name="q6" value="c"> Hack & Slash</label>
+                </fieldset>
+
+                <button class="button" id="submit-button" type="submit">Submit</button>
+                <button class="button" id="reset-button" type="reset" disabled>Reset</button>
+            </form>
+
+            <a class="button" href="GameIndex.html">Homepage</a>
+            <p id="score"></p>
+        </main>
+
+        <script src="GameJavaScript.js" defer></script>
+    </body>
+</html>
